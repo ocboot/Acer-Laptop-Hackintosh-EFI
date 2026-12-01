@@ -1,0 +1,28 @@
+{
+  "repo": "Acer-Laptop-Hackintosh-EFI",
+  "org": "ocboot",
+  "platform": "AMD",
+  "device_type": "Laptop",
+  "display_name": "Acer Laptop",
+  "description": "OpenCore 1.0.8 Hackintosh EFI configurations for Acer Laptop (1 models) — https://ocboot.com",
+  "topics": [
+    "hackintosh",
+    "opencore",
+    "opencore-efi",
+    "efi",
+    "macos",
+    "ocboot",
+    "laptop",
+    "amd",
+    "acer"
+  ],
+  "models": [
+    {
+      "rel": "笔记本/AMD/Acer/Aspire A515-45",
+      "slug": "acer-aspire-a515-45-efi",
+      "title_en": "Acer Aspire A515-45 Ryzen",
+      "folder": "Acer-Aspire-A515-45-Ryzen",
+      "version": "1.0.8"
+    }
+  ]
+}
