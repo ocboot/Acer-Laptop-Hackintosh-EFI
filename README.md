@@ -17,7 +17,7 @@
 
 ## Supported Models
 
-- **Acer Aspire A515-45 Ryzen** — [EFI Download](https://github.com/ocboot/Acer-Laptop-Hackintosh-EFI/releases/download/latest/Acer-Aspire-A515-45-Ryzen-EFI.7z) · [Details](https://ocboot.com/acer-aspire-a515-45-efi/)
+- **Acer Aspire A515-45 Ryzen** — [EFI Download](https://github.com/ocboot/Acer-Laptop-Hackintosh-EFI/releases/download/latest/Acer-Aspire-A515-45-Ryzen-EFI.7z) · [Details](https://ocboot.com/acer-aspire-a515-45-hackintosh-efi/)
 
 ## Installation Guide
 
